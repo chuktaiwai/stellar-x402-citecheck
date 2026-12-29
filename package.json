@@ -1,0 +1,15 @@
+{
+  "name": "stellar-x402-citecheck",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "HTTP 402 pay-per-call academic citation hallucination verifier settled natively on Stellar (XLM).",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs",
+    "demo": "node demo_e2e.mjs"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@stellar/stellar-sdk": "^14.0.0"
+  }
+}
