@@ -6,7 +6,8 @@
   "main": "server.mjs",
   "scripts": {
     "start": "node server.mjs",
-    "demo": "node demo_e2e.mjs"
+    "demo": "node demo_e2e.mjs",
+    "test": "node test_gateway.mjs"
   },
   "license": "MIT",
   "dependencies": {
