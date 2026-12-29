@@ -1,0 +1,46 @@
+{
+  "timestampUtc": "2026-12-29T00:10:13.694Z",
+  "network": "Stellar Testnet (Test SDF Network ; September 2015)",
+  "payeePublicKey": "GAZX5KICAINI7HCBUQPSPU22O245ER3IN4EOTLOQRRFQPMEVUVLSN4HA",
+  "payerPublicKey": "GC3NJ3U2TPAJT5I44GSR37BPXBT2ANCUVMIQVSCOLXHCJSJQ2TVQTH2M",
+  "paymentTxHash": "aa50328d06d73510adfa8aabaaebfb954c9125fda5ae6c3b9584f80c15aa0157",
+  "paymentLedger": 6495870,
+  "explorerUrl": "https://stellar.expert/explorer/testnet/tx/aa50328d06d73510adfa8aabaaebfb954c9125fda5ae6c3b9584f80c15aa0157",
+  "step1_http402_status": 402,
+  "step1_challenge_memo": "c402_1cde402f23c2",
+  "step2_http200_status": 200,
+  "step2_verification_summary": {
+    "total": 2,
+    "verified": 1,
+    "hallucinated": 1
+  },
+  "step2_results": [
+    {
+      "input": "10.1038/nature12373",
+      "doi": "10.1038/nature12373",
+      "status": "VERIFIED",
+      "hallucinationRisk": "low",
+      "sourcesConfirmed": [
+        "crossref",
+        "openalex"
+      ],
+      "metadata": {
+        "title": "Nanometre-scale thermometry in a living cell",
+        "year": 2013,
+        "venue": "Nature"
+      },
+      "latencyMs": 294
+    },
+    {
+      "input": "10.9999/fake.hallucinated.stellar.2026",
+      "doi": "10.9999/fake.hallucinated.stellar.2026",
+      "status": "HALLUCINATED_OR_NOT_FOUND",
+      "hallucinationRisk": "critical",
+      "sourcesConfirmed": [],
+      "metadata": null,
+      "latencyMs": 152
+    }
+  ],
+  "step3_replay_http409_status": 409,
+  "step3_replay_error": "PAYMENT_TX_ALREADY_CONSUMED"
+}
